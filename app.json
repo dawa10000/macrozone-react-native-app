@@ -39,6 +39,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1251d58b-702c-4aa4-97a7-995e288db995"
+      }
+    },
+    "owner": "dawalama07s-team"
   }
 }
